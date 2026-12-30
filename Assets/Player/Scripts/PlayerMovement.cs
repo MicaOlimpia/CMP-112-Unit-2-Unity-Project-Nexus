@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
@@ -7,10 +8,8 @@ public class Player : MonoBehaviour
     {
         
     }
+    void OnMove(InputValue movementValue)
+    { 
 
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 }
